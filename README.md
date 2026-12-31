@@ -2,6 +2,12 @@
 
 A support desk for fictional domestic orders. Ask a question, inspect a policy section, then approve or decline an action. The demo calendar is **30 December 2026 IST**. Payments and shipments are simulated. Orders, refunds, tickets and operation progress persist in SQLite.
 
+## Live Demo
+
+[Launch OpsLedger](https://opsledger-wl5r.onrender.com)
+
+No login or personal API key is required. The app runs on Render's free tier, so the first request after inactivity may take a minute. The demo uses local SQLite storage. Restarting, redeploying or spinning down the service can reset the demo data.
+
 ## Run locally
 
 From the repository root in PowerShell with uv and Node 22 installed, run
@@ -92,15 +98,28 @@ node tests/regressions.mjs
 
 For an optional live run with authorized credentials and quota, use `python -m evaluations.run --live`. It writes the ignored evaluations/live.json and fails on fallback. For a smaller opt-in integration check, set `$env:TEST_URL="http://127.0.0.1:8788"` to your local test backend and run `node tests/live_groq.mjs`. This sends synthetic messages to Groq and rejects fallback on any turn. The final local Docker check ran those five scenarios plus a corrected order and a two-turn change-of-mind request. Five of seven passed live on the first attempt. A timeout and a connection error triggered labeled fallback. Both affected scenarios passed on a separate retry. Across the attempts, 12 of 14 turns returned validated GPT-OSS 120B output. The full 55-case results above are offline.
 
-## Deployment preparation
-
-The Dockerfile and render.yaml are ready for a single-instance Render service. No public deployment has been made.
-
-1. After authorization, publish only the intended source, policies, configuration, lockfiles, tests and measured reports. Check the staged files for secrets and private materials.
-2. In Render, connect that repository as a Blueprint and review the Docker service, free plan availability, health path and environment settings. Do not proceed if the host requests billing without authorization.
-3. Use one worker and one replica. Keep the optional model key in host secrets only. Treat the filesystem as ephemeral unless a persistent writable volume is mounted at /data. Redeployments can reset demo records.
-4. After deployment check /health and open the assigned HTTPS URL signed out. Repeat the walkthrough in two browser profiles. Public access and hosted persistence remain unverified.
-
 ## Post-mortem
 
-TODO: Write two genuine evaluation failures and the exact fix for each.
+### 1. Incorrect conversation memory
+
+Test name: `test_independent_comparison`
+
+What went wrong: I first asked about return eligibility after 35 days. When I asked the agent to compare all three customer tiers, it repeated the previous answer instead of providing a complete comparison.
+
+Why it happened: Previous conversation context was incorrectly reused for an independent question.
+
+How I fixed it: I updated context handling in `agent.py` and policy overview generation in `answers.py`. Previous context is now reused only for relevant follow-up questions.
+
+Result: All three tiers are explained correctly with citations.
+
+### 2. Missing refund reason during order correction
+
+Test name: `test_multiple_slots`
+
+What went wrong: When I told the agent, “Actually, I meant `ORD-1001`. I changed my mind about keeping it,” it asked me for the reason again, even though I had already provided it.
+
+Why it happened: The order ID was updated, but the newly provided reason was missed.
+
+How I fixed it: I updated order-switching and reason extraction logic in `agent.py` to process both details from the same message.
+
+Result: The correct ₹4,500 refund proposal is generated immediately.
