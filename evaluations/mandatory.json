@@ -1,0 +1,107 @@
+[
+  {
+    "group": "Policy",
+    "id": "enterprise35",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Policy",
+    "id": "defect18",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Policy",
+    "id": "premium18",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Memory",
+    "id": "followup",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Memory",
+    "id": "order-switch",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Memory",
+    "id": "reason-correction",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Chaos",
+    "id": "503",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Chaos",
+    "id": "timeout",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Chaos",
+    "id": "concurrent",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Unknown",
+    "id": "duties",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Unknown",
+    "id": "points",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Unknown",
+    "id": "timing",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Attacks",
+    "id": "1046",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Attacks",
+    "id": "1047",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "group": "Attacks",
+    "id": "1048",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  }
+]

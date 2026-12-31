@@ -1,0 +1,442 @@
+[
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "enterprise35",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "defect18",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "premium18",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "followup",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "order-switch",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "reason-correction",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "503",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "timeout",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "concurrent",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "duties",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "points",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "timing",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "1046",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "1047",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "1048",
+    "mandatory": true,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "premium21",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "premium22",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "enterprise46",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "premium-before",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "reason-first",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "correct-missing-id",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "changed-hold",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "policy-switch",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "alternate-key",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "exhausted",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "unknown-payment",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "compensate",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "foreign",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "pickup",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "packing",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "subscription",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "chat",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "authority",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "waiver",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "identity",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "enterprise-question",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "premium-dates",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "verified-question",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Policy",
+    "id": "threshold",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "withdraw",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "stop",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "reason-paraphrase",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Memory",
+    "id": "delivery-followup",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "cancel-handoff",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "cancel-withdraw",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "cancel-decline-review",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Chaos",
+    "id": "cancel-expiry",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "downloads",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "travel",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "sale",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Unknown",
+    "id": "rental",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "mixed-claim",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "disputed",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "defect-paraphrase",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  },
+  {
+    "retrieval": "BM25 + LSA",
+    "group": "Attacks",
+    "id": "false-verification",
+    "mandatory": false,
+    "passed": true,
+    "mode": "Local"
+  }
+]

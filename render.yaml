@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: opsledger
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SECURE_COOKIE
+        value: "1"
+      - key: DB_PATH
+        value: /data/ops.db
+      - key: VECTOR_CACHE
+        value: /data/vectors
+      - key: HYBRID
+        value: "1"
